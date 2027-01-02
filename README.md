@@ -1,3 +1,5 @@
+> Fork of [Omni-Avatar/OmniAvatar](https://github.com/Omni-Avatar/OmniAvatar). The upstream README follows unchanged.
+
 <div align="center">
 <h1>OmniAvatar: Efficient Audio-Driven Avatar Video Generation with Adaptive Body Animation</h1>
 
